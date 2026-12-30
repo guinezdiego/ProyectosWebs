@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Inscripción cursos</title>
+    </head>
+
+    <body>
+        <h1>Inscripción cursos</h1>
+
+        <div>
+            <form action="#" method="post">
+                <label for="nombre_completo">Nombre completo:</label>
+                <input type="text" id="nombre_completo" name="nombre_completo" required>
+
+                <br><br>
+
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <br><br>
+
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="16">
+
+                <br><br>
+
+                <label for="fecha_nacimiento">Fecha de nacimiento:</label>
+                <input type="date" id="fecha_nacimiento" name="fecha_nacimiento">
+
+                <br><br>
+
+                <label for="curso">Curso:</label>
+                <select name="curso" id="curso">
+                    <option value="python">Python</option>
+                    <option value="java">Java</option>
+                    <option value="sql">SQL</option>
+                    <option value="javascript">JavaScript</option>
+                </select>
+
+                <br><br>
+                
+                <label for="modalidad">Modalidad:</label>
+                <br><br>
+                <input type="radio" id="presencial" name="modalidad" value="presencial">
+                <label for="presencial">Presencial</label>
+                <input type="radio"  id="online" name="modalidad" value="online">
+                <label for="online">Online</label>
+
+                <br><br>
+
+                <label for="mas_info">Mas sobre ti:</label>
+                <textarea name="mas_info" id="mas_info" rows="5" cols="30" placeholder="¿Porque quieres aprender programacion?"></textarea>
+
+                <br><br>
+
+                <input type="checkbox" name="terminos" required>
+                <label for="terminos">Acepto los terminos y condiciones.</label>
+
+                <br><br>
+
+                <button type="submit">Registrar alumno</button>
+                <button type="reset">Limpiar</button>
+            </form>
+        </div>
+    </body>
+</html>
